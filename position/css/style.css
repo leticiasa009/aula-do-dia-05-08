@@ -1,0 +1,25 @@
+main {
+    height: 8000px;
+}
+
+.borda{
+    border: 1px solid rgb(230, 213, 104);
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.relativa {
+    position:relative;
+    top: 10px;
+    left: 10px;
+}
+
+
+.fixa{
+    position: fixed;
+    background-color: aliceblue;
+    color: rgb(35, 77, 113);
+    width: 300px;
+    top: 100px;
+    left: 100px;
+}
